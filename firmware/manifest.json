@@ -1,14 +1,14 @@
 {
  "format": 1,
  "name": "RaceWheel",
- "generated": "2026-11-16T11:27:32Z",
+ "generated": "2026-12-03T23:40:12Z",
  "products": [
   {
    "id": "wheel_esp-advanceddisplay",
    "type": 6,
    "variant": 3,
    "name": "Wheel ESP32 · AdvancedDisplayWheel",
-   "version": "1.6.2",
+   "version": "1.7.0",
    "chip": "ESP32-S3",
    "chipRev": {
     "min": 0,
@@ -16,8 +16,8 @@
    },
    "update": {
     "file": "wheel_esp-advanceddisplay/firmware.bin",
-    "size": 1087600,
-    "sha256": "416302cd4c11e7730b88e3875ee10eea9570e2044d7fac5f0bf11994229de0db"
+    "size": 1091888,
+    "sha256": "647075b9f14d2ae4389687299c01697a405a1fa01b7fb780bb257fd0a737e82c"
    },
    "install": {
     "flashSize": "4MB",
@@ -48,8 +48,8 @@
      {
       "offset": 1376256,
       "file": "wheel_esp-advanceddisplay/firmware.bin",
-      "size": 1087600,
-      "sha256": "416302cd4c11e7730b88e3875ee10eea9570e2044d7fac5f0bf11994229de0db"
+      "size": 1091888,
+      "sha256": "647075b9f14d2ae4389687299c01697a405a1fa01b7fb780bb257fd0a737e82c"
      }
     ]
    }
@@ -59,7 +59,7 @@
    "type": 6,
    "variant": 2,
    "name": "Wheel ESP32 · AdvancedGT3",
-   "version": "1.6.2",
+   "version": "1.7.0",
    "chip": "ESP32-S3",
    "chipRev": {
     "min": 0,
@@ -67,8 +67,8 @@
    },
    "update": {
     "file": "wheel_esp-advancedgt3/firmware.bin",
-    "size": 1178432,
-    "sha256": "8936a5902a7bd03745ed2154c030e61357a3669860110ed56ae6052f5b4d7f66"
+    "size": 1182800,
+    "sha256": "167fe581a3c674df8855f82965bec07c1b99cdf588fea110cffe8975956f32b5"
    },
    "install": {
     "flashSize": "4MB",
@@ -99,8 +99,8 @@
      {
       "offset": 1376256,
       "file": "wheel_esp-advancedgt3/firmware.bin",
-      "size": 1178432,
-      "sha256": "8936a5902a7bd03745ed2154c030e61357a3669860110ed56ae6052f5b4d7f66"
+      "size": 1182800,
+      "sha256": "167fe581a3c674df8855f82965bec07c1b99cdf588fea110cffe8975956f32b5"
      }
     ]
    }
@@ -110,7 +110,7 @@
    "type": 6,
    "variant": 1,
    "name": "Wheel ESP32 · BasicGT3",
-   "version": "1.6.2",
+   "version": "1.7.0",
    "chip": "ESP32-S3",
    "chipRev": {
     "min": 0,
@@ -118,8 +118,8 @@
    },
    "update": {
     "file": "wheel_esp-basicgt3/firmware.bin",
-    "size": 1087488,
-    "sha256": "eb1fea52025818825cbc9740df50202d25f0a5ddcaff08482c672cde2ba7bece"
+    "size": 1091792,
+    "sha256": "b8018b54140f023fcbbfd6233da5fd9e548219b1f978bebac39e400c152b1186"
    },
    "install": {
     "flashSize": "4MB",
@@ -150,8 +150,8 @@
      {
       "offset": 1376256,
       "file": "wheel_esp-basicgt3/firmware.bin",
-      "size": 1087488,
-      "sha256": "eb1fea52025818825cbc9740df50202d25f0a5ddcaff08482c672cde2ba7bece"
+      "size": 1091792,
+      "sha256": "b8018b54140f023fcbbfd6233da5fd9e548219b1f978bebac39e400c152b1186"
      }
     ]
    }
@@ -160,7 +160,7 @@
    "id": "display",
    "type": 8,
    "name": "Display (ESP32-P4 before rev. 3.0)",
-   "version": "1.8.1",
+   "version": "1.9.0",
    "chip": "ESP32-P4",
    "chipRev": {
     "min": 0,
@@ -168,8 +168,8 @@
    },
    "update": {
     "file": "display/firmware.bin",
-    "size": 2435824,
-    "sha256": "b1fd50a42a60a6655b05732d7ed38018efb18fded1c31d8f72d5ca27baf225da"
+    "size": 2442192,
+    "sha256": "3d6e39d9aa1f044c6b72d2fc0d499c0763aa77b71b08fc74ba4b1df37b5340d6"
    },
    "install": {
     "flashSize": "16MB",
@@ -200,8 +200,8 @@
      {
       "offset": 2097152,
       "file": "display/firmware.bin",
-      "size": 2435824,
-      "sha256": "b1fd50a42a60a6655b05732d7ed38018efb18fded1c31d8f72d5ca27baf225da"
+      "size": 2442192,
+      "sha256": "3d6e39d9aa1f044c6b72d2fc0d499c0763aa77b71b08fc74ba4b1df37b5340d6"
      }
     ]
    }
@@ -210,7 +210,7 @@
    "id": "display-r3",
    "type": 8,
    "name": "Display (ESP32-P4 rev. 3.0 and later)",
-   "version": "1.8.1",
+   "version": "1.9.0",
    "chip": "ESP32-P4",
    "chipRev": {
     "min": 0,
@@ -218,8 +218,8 @@
    },
    "update": {
     "file": "display-r3/firmware.bin",
-    "size": 2437664,
-    "sha256": "a1ae684cb39f4467bf0345af49735570099042e53a12506b7c22ff907bed4e56"
+    "size": 2444032,
+    "sha256": "e704c00633cf336c8cfaa90f33ceaa81ff57c79e49c4eaa508830165b00f47c6"
    },
    "install": {
     "flashSize": "16MB",
@@ -250,8 +250,8 @@
      {
       "offset": 2097152,
       "file": "display-r3/firmware.bin",
-      "size": 2437664,
-      "sha256": "a1ae684cb39f4467bf0345af49735570099042e53a12506b7c22ff907bed4e56"
+      "size": 2444032,
+      "sha256": "e704c00633cf336c8cfaa90f33ceaa81ff57c79e49c4eaa508830165b00f47c6"
      }
     ]
    }
@@ -320,11 +320,11 @@
    "type": 5,
    "variant": 5,
    "name": "Wheel STM32 · AdvancedDisplayWheelClutch",
-   "version": "1.4.2",
+   "version": "1.5.0",
    "update": {
     "file": "wheel_stm-advanceddisplaywheelclutch/app.hex",
-    "size": 468642,
-    "sha256": "ead015a3e4cf2f1c74b74dc5c004433ab0023f2c4b6fa5165916f3fce571ad4f"
+    "size": 410485,
+    "sha256": "2ef5cf8e0388e5953160c3009722269073264759ea264d1ec00b7d1edaeb50a5"
    }
   }
  ],
