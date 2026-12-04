@@ -1,14 +1,14 @@
 {
  "format": 1,
  "name": "RaceWheel",
- "generated": "2026-12-03T23:40:12Z",
+ "generated": "2026-12-04T17:53:00Z",
  "products": [
   {
    "id": "wheel_esp-advanceddisplay",
    "type": 6,
    "variant": 3,
    "name": "Wheel ESP32 · AdvancedDisplayWheel",
-   "version": "1.7.0",
+   "version": "1.8.0",
    "chip": "ESP32-S3",
    "chipRev": {
     "min": 0,
@@ -16,8 +16,8 @@
    },
    "update": {
     "file": "wheel_esp-advanceddisplay/firmware.bin",
-    "size": 1091888,
-    "sha256": "647075b9f14d2ae4389687299c01697a405a1fa01b7fb780bb257fd0a737e82c"
+    "size": 1097088,
+    "sha256": "f11814813d318c29ce3c0b3e71ef03eb01c5424ac0b1b8f765b68071030da604"
    },
    "install": {
     "flashSize": "4MB",
@@ -48,8 +48,8 @@
      {
       "offset": 1376256,
       "file": "wheel_esp-advanceddisplay/firmware.bin",
-      "size": 1091888,
-      "sha256": "647075b9f14d2ae4389687299c01697a405a1fa01b7fb780bb257fd0a737e82c"
+      "size": 1097088,
+      "sha256": "f11814813d318c29ce3c0b3e71ef03eb01c5424ac0b1b8f765b68071030da604"
      }
     ]
    }
@@ -59,7 +59,7 @@
    "type": 6,
    "variant": 2,
    "name": "Wheel ESP32 · AdvancedGT3",
-   "version": "1.7.0",
+   "version": "1.8.0",
    "chip": "ESP32-S3",
    "chipRev": {
     "min": 0,
@@ -67,8 +67,8 @@
    },
    "update": {
     "file": "wheel_esp-advancedgt3/firmware.bin",
-    "size": 1182800,
-    "sha256": "167fe581a3c674df8855f82965bec07c1b99cdf588fea110cffe8975956f32b5"
+    "size": 1188000,
+    "sha256": "8fb1d0353879207c23bedfcf3bc5a0a1d9db5b0532e3b719363ad9760e88d3c3"
    },
    "install": {
     "flashSize": "4MB",
@@ -99,8 +99,8 @@
      {
       "offset": 1376256,
       "file": "wheel_esp-advancedgt3/firmware.bin",
-      "size": 1182800,
-      "sha256": "167fe581a3c674df8855f82965bec07c1b99cdf588fea110cffe8975956f32b5"
+      "size": 1188000,
+      "sha256": "8fb1d0353879207c23bedfcf3bc5a0a1d9db5b0532e3b719363ad9760e88d3c3"
      }
     ]
    }
@@ -110,7 +110,7 @@
    "type": 6,
    "variant": 1,
    "name": "Wheel ESP32 · BasicGT3",
-   "version": "1.7.0",
+   "version": "1.8.0",
    "chip": "ESP32-S3",
    "chipRev": {
     "min": 0,
@@ -118,8 +118,8 @@
    },
    "update": {
     "file": "wheel_esp-basicgt3/firmware.bin",
-    "size": 1091792,
-    "sha256": "b8018b54140f023fcbbfd6233da5fd9e548219b1f978bebac39e400c152b1186"
+    "size": 1096976,
+    "sha256": "bed6977047c1177305bb5356f6be5c249bf67346b74c91ef39b6acce2b527216"
    },
    "install": {
     "flashSize": "4MB",
@@ -150,8 +150,8 @@
      {
       "offset": 1376256,
       "file": "wheel_esp-basicgt3/firmware.bin",
-      "size": 1091792,
-      "sha256": "b8018b54140f023fcbbfd6233da5fd9e548219b1f978bebac39e400c152b1186"
+      "size": 1096976,
+      "sha256": "bed6977047c1177305bb5356f6be5c249bf67346b74c91ef39b6acce2b527216"
      }
     ]
    }
