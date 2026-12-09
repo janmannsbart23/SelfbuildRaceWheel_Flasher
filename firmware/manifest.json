@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "RaceWheel",
- "generated": "2026-12-08T13:51:39Z",
+ "generated": "2026-12-09T17:46:54Z",
  "products": [
   {
    "id": "wheel_esp-advanceddisplay",
@@ -160,7 +160,7 @@
    "id": "display",
    "type": 8,
    "name": "Display (ESP32-P4 before rev. 3.0)",
-   "version": "1.10.0",
+   "version": "1.11.0",
    "chip": "ESP32-P4",
    "chipRev": {
     "min": 0,
@@ -168,8 +168,8 @@
    },
    "update": {
     "file": "display/firmware.bin",
-    "size": 2443264,
-    "sha256": "cb6e6d32616befeb16861365dffc84b4997de8eece04bd3a55a29a7772a3b82d"
+    "size": 2446704,
+    "sha256": "ed27bac6973b15a8f4ec6ab75277fecd63279a2942adc982dae903c0f710f622"
    },
    "install": {
     "flashSize": "16MB",
@@ -200,8 +200,8 @@
      {
       "offset": 2097152,
       "file": "display/firmware.bin",
-      "size": 2443264,
-      "sha256": "cb6e6d32616befeb16861365dffc84b4997de8eece04bd3a55a29a7772a3b82d"
+      "size": 2446704,
+      "sha256": "ed27bac6973b15a8f4ec6ab75277fecd63279a2942adc982dae903c0f710f622"
      }
     ]
    }
@@ -210,7 +210,7 @@
    "id": "display-r3",
    "type": 8,
    "name": "Display (ESP32-P4 rev. 3.0 and later)",
-   "version": "1.10.0",
+   "version": "1.11.0",
    "chip": "ESP32-P4",
    "chipRev": {
     "min": 0,
@@ -218,8 +218,8 @@
    },
    "update": {
     "file": "display-r3/firmware.bin",
-    "size": 2445104,
-    "sha256": "4b02de228bc5fb6d64cebc85d7df279977a8f78f14025c4c2207d8dd84218f04"
+    "size": 2448544,
+    "sha256": "63d5a41f050321e723af0b27b92441e32ef1766e43dbdece79be2b60d952ec5f"
    },
    "install": {
     "flashSize": "16MB",
@@ -250,8 +250,8 @@
      {
       "offset": 2097152,
       "file": "display-r3/firmware.bin",
-      "size": 2445104,
-      "sha256": "4b02de228bc5fb6d64cebc85d7df279977a8f78f14025c4c2207d8dd84218f04"
+      "size": 2448544,
+      "sha256": "63d5a41f050321e723af0b27b92441e32ef1766e43dbdece79be2b60d952ec5f"
      }
     ]
    }
