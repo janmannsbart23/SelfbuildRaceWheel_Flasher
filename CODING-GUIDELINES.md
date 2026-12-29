@@ -26,6 +26,8 @@ section of the project's CLAUDE.md. If the project says something different, the
 - Values come from an ignored file (`*.local.h`, `DSecrets.hpp`, `.env`) or a build flag. Only a template with
   placeholders is checked in.
 - Exception: a key that is documented as public on purpose. It must not be used in any other product.
+- Keys that are already in use stay as they are unless the task is about them. Do not add new ones and do not copy them
+  into other repositories.
 - When you find a real secret in the code: report it and do not repeat the value in output or commits.
 
 ## Language
