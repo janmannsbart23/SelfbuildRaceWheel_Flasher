@@ -17,7 +17,10 @@ section of the project's CLAUDE.md. If the project says something different, the
   Exception: images published on purpose (`Prebuilt/`, `firmware/`).
 - Never edit generated code (CubeMX, DBCGen, `WebPage.hpp`) by hand. Change the source and regenerate. In CubeMX files
   only edit inside the `USER CODE` blocks.
-- Shared code belongs in `STM32_Library` or `ESP32_Library` (submodule or `symlink://`), not copied into the project.
+- Shared code belongs in `STM32_Library` or `ESP32_Library`, not copied into the project.
+- `STM32_Library` is cloned once next to the projects and only linked (CubeIDE: linked folder `STM32_Lib` with a relative
+  `PARENT-n-PROJECT_LOC` path). It is not a submodule. Scripts look for it next to the repository, `STM32_LIBRARY_DIR`
+  overrides that. `ESP32_Library` is included with `symlink://`.
 - Keep the README up to date: purpose, folder table, build, test. DIDs and protocols go into `docs/`.
 
 ## Secrets
