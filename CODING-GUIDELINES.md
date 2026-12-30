@@ -50,6 +50,42 @@ section of the project's CLAUDE.md. If the project says something different, the
 - Body: cause and effect, if they are not obvious.
 - Tags `v1.5.1`, commit subjects without the `v`.
 
+## Software identification
+
+A version number alone does not tell which software is running. Every tool, firmware and bootloader therefore has a name
+and a version and reports both. Full format: `docs/api.md` in the repository `Update-Server`.
+
+- Name: 1 to 48 characters from `a-z 0-9 _ -`, starting with a letter or digit, next to the version in exactly one place
+  in the code. It is the product ID on the update server, for example `uds-tool`, `flexhub`, `wheel_esp-basicgt3`.
+- A name belongs to one software and never changes. Bootloaders and variants with their own image have their own name.
+- Firmware and bootloaders with UDS: DID `0x001C` `software_name`, always 48 bytes of ASCII filled with `0x00`, readable
+  in every session without security access. It names the software that answers. The version is DID `0x0002`, in a
+  bootloader `0x0001`.
+- `STM32_Library` and `ESP32_Library` provide the DID, the project only sets name and version. The library's own
+  version stays in DID `0x0017`.
+- Requests to the update server: `User-Agent: <name>/<version>`. A tool that asks for another device also sends
+  `X-Update-Device: <name>/<version>` of that device.
+- Tools show name and version in the interface, firmware without UDS prints them at startup.
+
+## Update access of an ESP32
+
+ESP32 firmware that updates itself over Wi-Fi uses `Lib/Update` from `ESP32_Library` (2.8.0 or newer), not an own
+client. Each device gets its own certificate from the update server. Setup and requirements: `docs/update.md` in
+`ESP32_Library`.
+
+- For each new device, create a client in the web interface of the update server (Clients). The code works once and for
+  24 hours.
+- Pass the code to the build as a define in `platformio.ini`, set `config.enrollCode = UPDATE_ENROLL_CODE;` and flash
+  the device over USB:
+  ```ini
+  build_flags =
+      '-DUPDATE_ENROLL_CODE="XXXX-XXXX-XXXX-XXXX-XXXX"'
+  ```
+- Without a valid certificate, the device gets one with the code as soon as it reaches the server. Later starts and
+  updates use the stored certificate. After a full flash erase it needs a new code.
+- Until the code is redeemed it is a secret: do not commit it and do not publish a firmware that contains it. Afterwards
+  it is worthless.
+
 ## C++ (STM32, ESP32)
 
 C++17 on the ESP32 (`-std=gnu++17`). The format is defined by `.clang-format`: tabs, opening brace on the same line,
