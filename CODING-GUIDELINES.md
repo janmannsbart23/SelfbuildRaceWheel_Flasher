@@ -67,6 +67,12 @@ and a version and reports both. Full format: `docs/api.md` in the repository `Up
   `X-Update-Device: <name>/<version>` of that device.
 - Tools show name and version in the interface, firmware without UDS prints them at startup.
 
+## Platforms of PC tools
+
+- A tool for the PC normally also gets a version for Macs with Apple Silicon (ARM, `arm64`), not only for Windows.
+- Both versions are built from the same source with the same version number and are published in the same release.
+- Exceptions need a technical reason, for example a driver that only exists for Windows. State it in the README.
+
 ## Update access of an ESP32
 
 ESP32 firmware that updates itself over Wi-Fi uses `Lib/Update` from `ESP32_Library` (2.8.0 or newer), not an own
