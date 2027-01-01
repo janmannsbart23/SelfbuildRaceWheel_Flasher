@@ -70,6 +70,7 @@ and a version and reports both. Full format: `docs/api.md` in the repository `Up
 ## Platforms of PC tools
 
 - A tool for the PC normally also gets a version for Macs with Apple Silicon (ARM, `arm64`), not only for Windows.
+  Intel Macs (`x86_64`) get no build.
 - Both versions are built from the same source with the same version number and are published in the same release.
 - Exceptions need a technical reason, for example a driver that only exists for Windows. State it in the README.
 
